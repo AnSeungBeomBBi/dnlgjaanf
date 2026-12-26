@@ -65,3 +65,5 @@ h1::before{content:"";display:block;width:44px;height:44px;margin:0 auto 22px;tr
 button:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
 .spark{position:fixed;left:50%;top:45%;font-style:normal;font-size:22px;pointer-events:none;z-index:99}
 .wrap{overflow-x:auto}
+.mascot{max-width:260px;margin:0 auto;border-bottom:4px solid #6b3a22;border-radius:2px}
+.mascot img{display:block;width:100%;height:auto}

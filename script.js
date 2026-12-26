@@ -337,5 +337,5 @@ const HOME=[["📚 공부","📚","공부하기","노트, 반응식, 주기율�
 function home(){mode="홈";draw();scrollTo(0,0)}
 const baseMenu=menu;menu=()=>{if(mode=="홈"){document.documentElement.setAttribute("data-theme",theme);$("#tabs").innerHTML=`<div class="row">${Object.entries(THEMES).map(([k,n])=>`<button class="${k==theme?"on":""}" onclick="setTheme('${k}')">${n}</button>`).join("")}</div>`}else{baseMenu();$("#tabs").innerHTML=`<button class="homebtn" onclick="home()">🏠 처음 화면</button>`+$("#tabs").innerHTML}};
 const pageDraw=draw;draw=()=>{if(mode!="홈")return pageDraw();menu();const v=$("#view");v.className="";v.oninput=null;
-v.innerHTML=`<p class="lead">오늘은 무엇을 할까요?</p><div class="home">${HOME.map(([g,e,t,d],i)=>`<button style="--k:${C[[3,2,1,4][i]]}" onclick="go('${g}')"><span>${e}</span><strong>${t}</strong><small>${d}</small></button>`).join("")}</div>`};
+v.innerHTML=`<div class="mascot"><img src="mascot.png" alt="합격 증서를 든 안전모 고양이" width="581" height="600"></div><p class="lead">오늘은 무엇을 할까요?</p><div class="home">${HOME.map(([g,e,t,d],i)=>`<button style="--k:${C[[3,2,1,4][i]]}" onclick="go('${g}')"><span>${e}</span><strong>${t}</strong><small>${d}</small></button>`).join("")}</div>`};
 draw();
